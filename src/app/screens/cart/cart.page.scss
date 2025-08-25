@@ -1,0 +1,84 @@
+ion-content {
+  --padding-top: 1.6rem;
+  --padding-end: 1.6rem;
+
+  .title {
+    font-weight: 700;
+    color: #1f1f1f;
+    margin-bottom: 2rem;
+    padding-left: 1.6rem;
+  }
+
+  app-cart-item {
+    display: block;
+    width: 100%;
+    padding-left: 1.6rem;
+    background-color: #fff;
+  }
+
+  ion-list {
+    background: rgb(222, 222, 222);
+  }
+
+  ion-item-sliding {
+    margin-bottom: 2rem;
+    overflow: hidden;
+
+    ion-item {
+      --padding-start: 0;
+      --inner-padding-end: 0;
+      border-radius: 25px;
+    }
+
+    ion-item-options {
+      border: 5px solid #fff;
+      border-radius: 35px;
+      overflow: hidden;
+      background: #fff;
+
+      ion-item-option {
+        background: #fff;
+      }
+    }
+  }
+
+  .empty-cart {
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+
+    ion-icon {
+      font-size: 8rem;
+    }
+
+    p {
+      font-size: 1.8rem;
+    }
+  }
+
+  app-button {
+    display: block;
+    padding-left: 1.6rem;
+
+    span {
+      margin-left: 10px;
+      font-size: 1.5rem;
+
+      sub {
+        font-weight: 400;
+        font-size: 0.9rem;
+      }
+    }
+  }
+}
+
+/* Custom style for the Place Order button */
+.place-order-btn {
+  color: white;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 8px;
+}

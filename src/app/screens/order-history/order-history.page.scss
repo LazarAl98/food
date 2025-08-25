@@ -1,0 +1,71 @@
+ion-content {
+  background-color: #f4f4f9;
+  padding: 16px;
+}
+
+ion-list {
+  margin-top: 16px;
+}
+
+// .order-card {
+//   background-color: #fff;
+//   border-radius: 10px;
+//   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+//   margin-bottom: 16px;
+//   padding: 16px;
+//   transition: all 0.3s ease;
+// }
+
+// .order-card:hover {
+//   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+// }
+
+ion-item {
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --inner-padding-top: 8px;
+  --inner-padding-bottom: 8px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  transition: transform 0.2s ease;
+}
+
+ion-item:hover {
+  transform: translateY(-4px);
+}
+
+ion-label h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #f4f4f4;
+  margin-bottom: 8px;
+}
+
+ion-label p {
+  font-size: 1rem;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+ion-label ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ion-label ul li {
+  font-size: 0.9rem;
+  color: #fdfdfd;
+  margin-bottom: 4px;
+}
+
+ion-item .order-id {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+ion-back-button {
+  color: white;
+}

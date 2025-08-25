@@ -1,0 +1,22 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Offers</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <h1>Special Offers</h1>
+  <ion-list>
+    <ion-item *ngFor="let food of offers">
+      <ion-thumbnail slot="start">
+        <img [src]="food.image" alt="{{ food.title }}" />
+      </ion-thumbnail>
+      <ion-label>
+        <h2>{{ food.title }}</h2>
+        <p><strong>{{ food.offer }}</strong></p>
+      </ion-label>
+      <ion-label>{{ food.title }} - <b>{{ food.discount }}% off</b></ion-label>
+      <ion-button (click)="addToCartWithOffer(food)"> Add to Cart </ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content>

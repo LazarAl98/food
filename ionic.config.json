@@ -1,5 +1,8 @@
 {
   "name": "food-delivery app",
-  "integrations": {},
+  "integrations": {
+    "cordova": {},
+    "capacitor": {}
+  },
   "type": "angular"
 }

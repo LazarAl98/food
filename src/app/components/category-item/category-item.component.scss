@@ -1,0 +1,55 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  .image-card {
+    background-color: rgb(255, 255, 255);
+    padding: 0.8rem;
+    border-radius: 1.5rem;
+    margin-bottom: 0.5rem;
+
+    ion-img {
+      opacity: 0.8;
+    }
+  }
+
+  p {
+    color: rgb(255, 255, 255);
+  }
+}
+
+.wrapper.active {
+  .image-card {
+    background-color: rgb(225, 132, 19);
+    width: 6rem;
+    height: 6rem;
+  }
+  .image-card img {
+    width: 100%; /* Ensures the image fills the card */
+    height: 100%; /* Ensures the image fills the card */
+    object-fit: cover; /* Maintains aspect ratio, cropping if necessary */
+  }
+
+  p {
+    color: rgb(225, 225, 225);
+    font-weight: 600;
+  }
+}
+
+@media (min-width: 768px) {
+  .wrapper .image-card,
+  .wrapper.active .image-card {
+    width: 8rem; /* Slightly larger on bigger screens */
+    height: 8rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .wrapper .image-card,
+  .wrapper.active .image-card {
+    width: 12rem;
+    height: 12rem;
+  }
+}

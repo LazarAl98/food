@@ -1,0 +1,25 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button text="Back"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Order History</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-list>
+    <ion-item *ngFor="let order of orders">
+      <ion-label>
+        <h2>Order #{{ order.id }}</h2>
+        <p>Date: {{ order.date }}</p>
+        <p>Total: ${{ order.totalAmount }}</p>
+        <ul>
+          <li *ngFor="let item of order.items">
+            {{ item.quantity }} x {{ item.name }}
+          </li>
+        </ul>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

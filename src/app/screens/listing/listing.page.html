@@ -1,0 +1,32 @@
+<ion-content>
+  <!---------HEADER -------->
+  <div class="header">
+    <h1>Menu</h1>
+    <div class="avatar">
+      <ion-img src="assets\images\avatar.png"></ion-img>
+    </div>
+  </div>
+  <!---------SEARCHBAR -------->
+  <app-searchbar
+    (searchTextChanged)="onSearchTextChanged($event)"
+  ></app-searchbar>
+
+  <!---------CATEGORY-------->
+  <div class="categories">
+    <app-category-item
+      *ngFor="let category of categories"
+      [item]="category"
+      (click)="selectCategory(category)"
+    ></app-category-item>
+  </div>
+
+  <!----- PRODUCTS-->
+  <h1 class="list-header">Popular</h1>
+  <div class="food-list">
+    <app-food-card
+      *ngFor="let food of foods"
+      [item]="food"
+      (clicked)="goToDetailPage(food.id)"
+    ></app-food-card>
+  </div>
+</ion-content>
